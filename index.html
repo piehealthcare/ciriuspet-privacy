@@ -23,7 +23,7 @@
 <body>
 <div class="wrap">
   <h1 id="t-title">개인정보처리방침</h1>
-  <div class="updated" id="t-updated">시행일 · 2026년 10월 13일</div>
+  <div class="updated" id="t-updated">시행일 · 2026년 12월 30일</div>
   <div class="langsel">
     <button id="b-ko" class="on" onclick="setLang('ko')">한국어</button>
     <button id="b-en" onclick="setLang('en')">English</button>
@@ -34,10 +34,10 @@
 <script>
 const DATA = {
   ko: {
-    title:'개인정보처리방침', updated:'시행일 · 2026년 10월 13일',
+    title:'개인정보처리방침', updated:'시행일 · 2026년 12월 30일',
     intro:'주식회사 파이헬스케어(이하 "회사")는 따땃타임 앱(이하 "서비스") 이용자의 개인정보를 소중히 다루며, 관련 법령을 준수합니다.',
     secs:[
-      ['1. 수집하는 정보','따땃타임은 서비스 제공에 꼭 필요한 최소한의 정보만 다룹니다.\n\n· 반려동물 정보: 아이 이름, 견종, 생일·입양일(선택)\n· 케어 기록: 따땃 세션 기록(날짜·시간), 컨디션 메모, 케어 루틴, 스티커·리포트 등 파생 기록\n· 프로필(선택): 닉네임 — 루틴 공개·랭킹 기능을 쓸 때만 만들어요\n· 소셜 로그인(선택): Google·Apple 계정의 식별값과 (제공되는 경우) 이메일 — 로그인 처리를 위해 Firebase Authentication 에서만 다루며, 서비스 데이터베이스에 따로 저장하거나 다른 사용자에게 보여주지 않아요\n· 제보(선택): 견종·일러스트를 제보할 때 직접 적은 내용, 고른 견종·기기, 작성 시각, 로그인한 경우 계정 식별값 — \'보내기\'를 누를 때만 전송돼요\n· 보호자의 이름, 전화번호, 위치 정보는 수집하지 않습니다.'],
+      ['1. 수집하는 정보','따땃타임은 서비스 제공에 꼭 필요한 최소한의 정보만 다룹니다.\n\n· 반려동물 정보: 아이 이름, 견종, 생일·입양일(선택)\n· 케어 기록: 따땃 세션 기록(날짜·시간), 컨디션 메모, 케어 루틴, 스티커·리포트 등 파생 기록\n· 프로필(선택): 닉네임 — 루틴 공개·랭킹 기능을 쓸 때만 만들어요\n· 소셜 로그인(선택): Google·Apple 계정의 식별값과 (제공되는 경우) 이메일 — 로그인 처리를 위해 Firebase Authentication 에서만 다루며, 서비스 데이터베이스에 따로 저장하거나 다른 사용자에게 보여주지 않아요\n· 제보(선택): 견종·일러스트를 제보할 때 직접 적은 내용, 고른 견종·기기, 작성 시각, 로그인한 경우 계정 식별값 — \'보내기\'를 누를 때만 전송돼요\n· 위치(선택): \'동네 산책\'을 쓸 때만, 걸을 모양을 찾고 걸은 길을 그리는 데 써요. 걸은 길과 우리 땅은 이 기기에만 저장되고 서버로 보내지 않아요(휴대폰의 구글·애플 백업을 켜 두었다면 본인 백업에는 담길 수 있어요). 지도와 걷는 길은 공개 지도(OpenFreeMap)에서 불러와요. 그래서 그 동네의 대략적인 자리가 OpenFreeMap에 전달돼요\n· 보호자의 이름과 전화번호는 수집하지 않습니다.'],
       ['2. 사진은 이 기기에만','따땃타임에서 찍거나 고른 착용샷 사진은 사용자의 기기에만 저장됩니다. 서버로 업로드하거나 외부로 전송하지 않으며, 회사는 사진에 접근할 수 없습니다.'],
       ['3. 저장과 백업','모든 기록은 기본적으로 사용자의 기기 안에 저장됩니다.\n\n로그인(소셜 계정)을 하면 케어 루틴, 주간 따땃지수, 세션 기록(사진 제외), 기기를 바꿔도 기록을 이어 주기 위한 아이 이름·종·품종이 Google Firebase(Authentication·Cloud Firestore)에 백업됩니다. Firebase 는 Google LLC 가 제공하는 클라우드 서비스로, 데이터는 암호화된 통신으로 전송·보관됩니다.'],
       ['4. 이용 목적','· 케어 기록·일지·리포트 등 앱 기능 제공\n· 로그인 시 기기 변경·재설치에 대비한 기록 백업\n· 루틴 공개·주간 랭킹 등 커뮤니티 기능(닉네임만 표시)\n· 견종·일러스트를 더 닮게 고치기 위한 제보 검토\n\n수집한 정보를 광고 목적으로 제3자에게 제공하지 않습니다.'],
@@ -48,10 +48,10 @@ const DATA = {
     ],
   },
   en: {
-    title:'Privacy Policy', updated:'Effective · October 13, 2026',
+    title:'Privacy Policy', updated:'Effective · December 30, 2026',
     intro:'Pie Healthcare Co., Ltd. ("the company") treats the personal information of Cozy Time app ("the service") users with care and complies with applicable laws.',
     secs:[
-      ['1. Information We Collect',"Cozy Time only handles the minimum information needed to provide the service.\n\n· Pet info: your buddy's name, breed, birthday/adoption day (optional)\n· Care records: Cozy session logs (date & time), condition memos, care routines, and derived records such as stickers and reports\n· Profile (optional): a nickname — created only if you use routine sharing or rankings\n· Social sign-in (optional): your Google or Apple account identifier and, if provided, email — handled only by Firebase Authentication to sign you in; we don't store them in our service database or show them to other users\n· Reports (optional): when you report a breed or illustration issue, the text you write, the breed and devices you picked, the time, and your account identifier if signed in — sent only when you tap Send\n· We do not collect the pet parent's name, phone number, or location."],
+      ['1. Information We Collect',"Cozy Time only handles the minimum information needed to provide the service.\n\n· Pet info: your buddy's name, breed, birthday/adoption day (optional)\n· Care records: Cozy session logs (date & time), condition memos, care routines, and derived records such as stickers and reports\n· Profile (optional): a nickname — created only if you use routine sharing or rankings\n· Social sign-in (optional): your Google or Apple account identifier and, if provided, email — handled only by Firebase Authentication to sign you in; we don't store them in our service database or show them to other users\n· Reports (optional): when you report a breed or illustration issue, the text you write, the breed and devices you picked, the time, and your account identifier if signed in — sent only when you tap Send\n· Location (optional): used only while you use Real walk, to find shapes to walk and draw the path you walk. Your route and land are stored only on this device and never sent to our servers (if you turned on your phone's own Google or Apple backup, your personal backup may include them). The map and walking paths come from a public map (OpenFreeMap), so the approximate area is shared with OpenFreeMap\n· We do not collect the pet parent's name or phone number."],
       ['2. Photos Stay on This Device','Photos taken or chosen in Cozy Time are stored only on your device. They are never uploaded to a server or sent externally, and the company cannot access them.'],
       ['3. Storage and Backup','By default, all records are stored on your device.\n\nIf you sign in (with a social account), your care routines, weekly Cozy Meter, session records (photos excluded), and the name, species and breed of each pet (so records reconnect on a new phone) are backed up to Google Firebase (Authentication & Cloud Firestore). Firebase is a cloud service provided by Google LLC, and data is transmitted and stored over encrypted connections.'],
       ['4. How We Use It','· Providing app features such as care records, the diary, and reports\n· Backing up records against device changes or reinstalls when signed in\n· Community features such as routine sharing and weekly rankings (only your nickname is shown)\n· Reviewing reports to make breeds and illustrations look more like your buddy\n\nWe do not provide collected information to third parties for advertising.'],
